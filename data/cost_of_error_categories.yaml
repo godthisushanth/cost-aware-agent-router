@@ -1,0 +1,20 @@
+# Estimated downstream cost (USD) of a *wrong* answer, per intent category.
+#
+# This is the number that makes routing "cost-of-error aware" instead of
+# just "cost aware": a wrong answer in `clinical_urgent` is worth far more
+# than a wrong answer in `general_faq`, even though both cost the same
+# fraction of a cent to generate. In a real deployment these numbers should
+# come from actual business data (refund amounts, escalation handling cost,
+# compliance fines, clinical risk estimates) — these are illustrative
+# defaults for the demo.
+
+categories:
+  general_faq: 0.50
+  routine_note: 3.00
+  crop_advisory: 15.00
+  billing_dispute: 40.00
+  clinical_routine: 60.00
+  clinical_urgent: 500.00
+
+# Fallback used for any category not listed above.
+default_cost_of_error: 5.00

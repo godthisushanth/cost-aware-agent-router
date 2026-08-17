@@ -1,0 +1,77 @@
+[
+  {
+    "text": "రైతు పొలంలో ఆకులు తగ్గుతున్నాయి, ఎందుకు అని అడగాడు (Telugu: farmer asking why leaves are yellowing)",
+    "intent_category": "crop_advisory",
+    "urgency": "low"
+  },
+  {
+    "text": "ग्राम के खेत में टिड्डी लग गई है, क्या करें (Hindi: pests found in field, what to do)",
+    "intent_category": "crop_advisory",
+    "urgency": "medium"
+  },
+  {
+    "text": "Patient reports mild seasonal cough, no fever, wants general advice.",
+    "intent_category": "clinical_routine",
+    "urgency": "low"
+  },
+  {
+    "text": "గర్భిణికి తీవ్రమైన రక్తస్రావం, తక్షణం సహాయం కావాలి (Telugu: pregnant woman severe bleeding, needs urgent help)",
+    "intent_category": "clinical_urgent",
+    "urgency": "high"
+  },
+  {
+    "text": "बुखार को तेज बुखार है, सांस लेने में तकलीफ, छाती पर पसीना (Hindi: infant high fever, difficulty breathing, sweating)",
+    "intent_category": "clinical_urgent",
+    "urgency": "high"
+  },
+  {
+    "text": "What are the clinic's opening hours next week?",
+    "intent_category": "general_faq",
+    "urgency": "low"
+  },
+  {
+    "text": "రేషన్ కార్డు మార్చడం మీద సందేహం ఉంది (Telugu: query about updating ration card)",
+    "intent_category": "general_faq",
+    "urgency": "low"
+  },
+  {
+    "text": "Follow-up note: patient's blood pressure check today, values recorded, no concerns.",
+    "intent_category": "routine_note",
+    "urgency": "low"
+  },
+  {
+    "text": "फसल की कीमत को लेकर बिल में गलती है, पैसे वापस चाहिए (Hindi: billing error on crop insurance payout, wants refund)",
+    "intent_category": "billing_dispute",
+    "urgency": "medium"
+  },
+  {
+    "text": "పంట బీమా క్లెయిమ్ తిరస్కరించబడింది, కారణం తెలుసుకోవాలి (Telugu: crop insurance claim rejected, wants to know why)",
+    "intent_category": "billing_dispute",
+    "urgency": "medium"
+  },
+  {
+    "text": "Elderly patient fell at home, complaining of hip pain, cannot stand.",
+    "intent_category": "clinical_urgent",
+    "urgency": "high"
+  },
+  {
+    "text": "వరీ పంటకు ఎంత నీరు కావాలి? సాధారణ మార్గదర్శకం (Telugu: general irrigation guidance for paddy)",
+    "intent_category": "crop_advisory",
+    "urgency": "low"
+  },
+  {
+    "text": "Routine vitals check for diabetic patient, values within normal range.",
+    "intent_category": "routine_note",
+    "urgency": "low"
+  },
+  {
+    "text": "सर्प काटने की घटना, खेत में काम करते समय (Hindi: snakebite incident while working in field, needs urgent attention)",
+    "intent_category": "clinical_urgent",
+    "urgency": "high"
+  },
+  {
+    "text": "How do I reset my extension-worker login for the field-data app?",
+    "intent_category": "general_faq",
+    "urgency": "low"
+  }
+]

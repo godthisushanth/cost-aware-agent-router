@@ -1,0 +1,38 @@
+# Model tier registry.
+#
+# Each tier is a candidate an agent request can be routed to. Costs are USD
+# per 1,000 tokens. `capability_score` is a rough 0-1 proxy for answer
+# quality, used only for documentation/demo narration, not by the policies
+# below (which optimize cost + risk, not raw capability).
+#
+# `local: true` tiers require no network connection (e.g. a small on-device
+# or LAN model) and are always free/near-free. `local: false` tiers require
+# network access and cost real money.
+
+tiers:
+  - name: local-small
+    provider: mock
+    local: true
+    requires_network: false
+    cost_per_1k_input: 0.0
+    cost_per_1k_output: 0.0
+    capability_score: 0.55
+    assumed_error_rate: 0.18
+
+  - name: cloud-mid
+    provider: mock
+    local: false
+    requires_network: true
+    cost_per_1k_input: 0.15
+    cost_per_1k_output: 0.60
+    capability_score: 0.78
+    assumed_error_rate: 0.08
+
+  - name: cloud-premium
+    provider: mock
+    local: false
+    requires_network: true
+    cost_per_1k_input: 1.00
+    cost_per_1k_output: 3.00
+    capability_score: 0.95
+    assumed_error_rate: 0.03
