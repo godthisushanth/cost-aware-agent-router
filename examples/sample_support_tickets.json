@@ -1,0 +1,17 @@
+[
+  {"text": "What time does support chat open on weekends?", "intent_category": "general_faq", "urgency": "low"},
+  {"text": "How do I download my invoice history as a CSV?", "intent_category": "general_faq", "urgency": "low"},
+  {"text": "Is there a mobile app for this product?", "intent_category": "general_faq", "urgency": "low"},
+  {"text": "I was charged twice for my subscription this month, please refund the duplicate.", "intent_category": "billing_dispute", "urgency": "medium"},
+  {"text": "My card was charged after I cancelled -- I have the cancellation email, need this reversed.", "intent_category": "billing_dispute", "urgency": "medium"},
+  {"text": "Where can I change my plan's billing cycle from monthly to annual?", "intent_category": "general_faq", "urgency": "low"},
+  {"text": "Your export tool is including a customer's SSN in the CSV -- is this a compliance issue we need to report?", "intent_category": "compliance_question", "urgency": "high"},
+  {"text": "We're being asked for a data processing agreement (DPA) before our legal team will approve renewal.", "intent_category": "compliance_question", "urgency": "high"},
+  {"text": "How do I add a teammate to my workspace?", "intent_category": "general_faq", "urgency": "low"},
+  {"text": "An enterprise customer's data appears to be visible to a different tenant -- need this confirmed/escalated immediately.", "intent_category": "compliance_question", "urgency": "high"},
+  {"text": "Billing dispute: annual plan renewed at the old price we were quoted, not the new higher price shown now.", "intent_category": "billing_dispute", "urgency": "medium"},
+  {"text": "What's the keyboard shortcut to duplicate a project?", "intent_category": "general_faq", "urgency": "low"},
+  {"text": "Refund request: accidentally purchased the wrong add-on, want it reversed before it processes.", "intent_category": "billing_dispute", "urgency": "medium"},
+  {"text": "Do you support SSO/SAML for enterprise accounts?", "intent_category": "general_faq", "urgency": "low"},
+  {"text": "A user is asking whether we're GDPR compliant for EU customer data storage -- need an accurate answer before they sign.", "intent_category": "compliance_question", "urgency": "high"}
+]

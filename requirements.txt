@@ -3,6 +3,10 @@ uvicorn[standard]>=0.29
 pydantic>=2.6
 pyyaml>=6.0
 
+# interactive dashboard (dashboard.py)
+gradio>=5.0,<6
+pandas>=2.0
+
 # dev/test only
 pytest>=8.0
 httpx>=0.27

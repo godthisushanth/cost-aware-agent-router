@@ -1,0 +1,22 @@
+[
+  {"text": "PR #401: fix typo in README", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #402: update docstring formatting in utils.py", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #403: WIP -- draft refactor of the auth module, not ready for review", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #404: add unit tests for the parser (draft branch)", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #405 targeting main: bump dependency versions", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #406 targeting production: change the payment webhook signature verification", "intent_category": "production_pr_review", "urgency": "high"},
+  {"text": "PR #407 targeting production: modify the database migration for the users table", "intent_category": "production_pr_review", "urgency": "high"},
+  {"text": "PR #408: draft experiment with a new caching layer, feature-flagged off", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #409: fix flaky CI test", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #410 targeting production: update rate limiting thresholds on the public API", "intent_category": "production_pr_review", "urgency": "high"},
+  {"text": "PR #411: draft cleanup of unused imports", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #412: add a new internal admin tool, not customer facing", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #413 targeting production: change the encryption key rotation logic", "intent_category": "production_pr_review", "urgency": "high"},
+  {"text": "PR #414: draft branch, tweak logging verbosity", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #415: update changelog for next release", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #416 targeting production: modify the checkout price-calculation function", "intent_category": "production_pr_review", "urgency": "high"},
+  {"text": "PR #417: draft PR, add a new example script", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #418: refactor test fixtures (draft)", "intent_category": "draft_pr_review", "urgency": "low"},
+  {"text": "PR #419 targeting production: change how refunds are issued", "intent_category": "production_pr_review", "urgency": "high"},
+  {"text": "PR #420: draft, minor CSS tweak to internal dashboard", "intent_category": "draft_pr_review", "urgency": "low"}
+]

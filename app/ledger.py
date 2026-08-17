@@ -59,6 +59,14 @@ class Ledger:
         )
         self._conn.commit()
 
+    def clear_spend(self, budget_id: str) -> None:
+        """Wipe recorded spend for one budget_id (e.g. an interactive demo's
+        'reset' button). Outcome history is left untouched -- that's learned
+        knowledge, not a per-period counter.
+        """
+        self._conn.execute("DELETE FROM spend_events WHERE budget_id = ?", (budget_id,))
+        self._conn.commit()
+
     def spend_in_period(self, budget_id: str, period_start: float, period_end: float) -> float:
         row = self._conn.execute(
             "SELECT COALESCE(SUM(amount), 0) FROM spend_events "

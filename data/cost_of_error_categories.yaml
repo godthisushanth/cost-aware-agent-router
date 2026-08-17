@@ -16,5 +16,12 @@ categories:
   clinical_routine: 60.00
   clinical_urgent: 500.00
 
+  # customer support triage scenario
+  compliance_question: 500.00
+
+  # CI/coding agent scenario
+  draft_pr_review: 2.00
+  production_pr_review: 150.00
+
 # Fallback used for any category not listed above.
 default_cost_of_error: 5.00
