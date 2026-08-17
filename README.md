@@ -43,7 +43,7 @@ story.
 The demo (`examples/field_documentation_demo.py`) models a rural clinic +
 agri-extension program in India: field workers record voice notes in Telugu,
 Hindi, and English (the kind of transcript this router's sibling project,
-[transcribe-language](../transcribe-language), produces), and each note needs
+[transcribe-language](https://github.com/godthisushanth/transcribe-language), produces), and each note needs
 LLM-assisted summarization/triage. Connectivity is intermittent, the program
 has a small fixed daily budget, and a wrong answer on a snakebite note is not
 the same as a wrong answer on "what are the clinic's hours."
