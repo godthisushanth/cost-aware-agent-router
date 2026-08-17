@@ -22,6 +22,22 @@ by composing three policy layers none of the above have:
 Every decision returns a human-readable **trace** of which policy did what —
 this is explainable by construction, not a black-box score.
 
+## Interactive dashboard
+
+```bash
+python dashboard.py
+```
+
+Opens a browser UI (Gradio) with four tabs: a free-form "Explore a request"
+form that keeps a running budget so you can watch pacing pressure build up
+across submissions, plus three preset scenarios — field documentation,
+customer support triage, and a CI/coding-agent PR review queue — each
+charting cumulative spend against the ideal pacing curve and listing every
+routing decision made. The three scenarios deliberately isolate different
+policies: field documentation is the connectivity story, support triage is
+the cost-of-error story, and the CI agent is the budget-pacing-under-bursty-load
+story.
+
 ## Flagship scenario: multilingual field documentation
 
 The demo (`examples/field_documentation_demo.py`) models a rural clinic +
